@@ -1,0 +1,43 @@
+{
+  "name": "trading_server",
+  "version": "1.0.0",
+  "description": "Trading-App - A mordern trading platform API server",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "nodemon src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "buffer-from": "^1.1.2",
+    "dotenv": "^17.2.2",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "google-auth-library": "^10.3.0",
+    "http-status-code": "^2.1.0",
+    "inline-css": "^4.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.2.0",
+    "mongoose": "^8.18.0",
+    "node-cron": "^4.2.1",
+    "node-rsa": "^1.1.1",
+    "nodemailer": "^7.0.6",
+    "otp-generator": "^4.0.1",
+    "socket.io": "^4.8.1",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.4.0",
+    "@types/nodemailer": "^7.0.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
